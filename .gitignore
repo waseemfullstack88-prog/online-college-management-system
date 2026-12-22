@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+dist/
+.env
+.env*.local
+*.log
+*.sqlite
+*.db
+.phpunit.result.cache
+.DS_Store
+server/public/uploads/*
+!server/public/uploads/.gitignore
